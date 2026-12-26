@@ -1,0 +1,14 @@
+﻿{
+    "schemaVersion":  1,
+    "applicationId":  "com.yuanzhe.app",
+    "versionCode":  100,
+    "versionName":  "0.1.0",
+    "minSupportedSchemaVersion":  1,
+    "apkFileName":  "app-release.apk",
+    "apkUrl":  "https://github.com/shierbd/yuanzhe-releases/releases/latest/download/app-release.apk",
+    "apkSizeBytes":  2815200,
+    "sha256":  "a6b1a7e14f2485792cfc094f3221c911834c06ae50f70c0b697b3543b305e51b",
+    "signingCertSha256":  "31770ee321f5e717db11f179c00e1798b8cdbf4e9820ce8c32d0b172af5c74cd",
+    "releaseNotes":  "M0 baseline",
+    "publishedAt":  "2026-12-26T18:53:19.1981586Z"
+}
